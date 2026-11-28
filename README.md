@@ -45,7 +45,4 @@ Feature 6: Settings
 - Dark / Light theme
 - Fullscreen
 
-Screenshots
-![Main Menu](main_menu.jpg)
-![Gameplay](gameplay.jpg)
-![Result Screen](result.jpg)
+
